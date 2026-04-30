@@ -1,0 +1,121 @@
+body {
+  background-color: #88bcbd;
+  color: #13070C;
+  font-size: 16px;
+  font-family: "Stack Sans Text", sans-serif;
+  line-height: 1.3;
+  margin: 0;
+}
+h1 {
+  font-family: "Stack Sans Text", sans-serif;
+  font-weight: bold;
+  line-height: 1.0;
+  font-size: 24px;
+}
+h2,
+h3 {
+  font-family: "Stack Sans Text", sans-serif;
+  color: #302036;
+  font-weight: 600;
+  line-height: 1.4;
+  font-size: 18px;
+}
+a {
+  text-decoration: none;
+  color: #08415C;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    transition: text-decoration 0.2s ease;
+  }
+}
+ul {
+  display: flex;
+  list-style-type: none;
+  padding: 0px;
+  gap: 14px;
+  justify-content: center;
+}
+
+.container {
+  width: 800px;
+  margin: 0 auto;
+  padding: 10px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.card,
+.social_card {
+  background-color: #EFF9F0;
+  padding: 20px;
+  border-radius: 4px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  background-color: #08415C;
+  color: #EFF9F0;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.btn:hover,
+.btn:focus,
+.social_link:hover,
+.social_link:hover {
+  background-color: #357DED;
+  color: #EFF9F0;
+}
+
+.img-circle {
+  border-radius: 40px;
+}
+
+.social_link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background-color: #08415C;
+  color: #EFF9F0;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 0;
+}
+
+.social_link i {
+  font-size: 30px;
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    max-width: 300px;
+    padding: 12px;
+  }
+}
